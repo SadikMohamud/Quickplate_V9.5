@@ -1,0 +1,1 @@
+-- See conversation: core tables for restaurants, tables, menu_items, orders, etc.

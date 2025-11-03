@@ -1,0 +1,1 @@
+Deploy on Vercel. Add env vars SUPABASE_URL and SUPABASE_ANON_KEY.

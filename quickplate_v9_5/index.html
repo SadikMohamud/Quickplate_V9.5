@@ -1,0 +1,38 @@
+
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuickPlate by Snurm</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/base.css">
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script type="module">import { ensureLoggedUI } from './js/app.js'; addEventListener('DOMContentLoaded', ensureLoggedUI);</script>
+</head><body class="band">
+<header class="header"><div class="logo"><img src="./assets/icons/logo.png" alt=""></div><div class="right"><a class="btn" data-login-link href="/login.html">Login</a></div></header>
+<main class="container">
+<section class="veil hero">
+<div>
+  <h1>Quick, clean ordering. No apps. No hassle.</h1>
+  <p>Text‑only menus, instant QR ordering, multi‑restaurant accounts, separate billing per venue.</p>
+  <div class="actions">
+    <a class="btn solid" data-start-link href="/signup.html">Start Free Trial</a>
+    <a class="btn" href="/pricing.html">See Pricing</a>
+  </div>
+  <div class="small" style="margin-top:8px">7‑day free trial. No auto charge until you add a restaurant.</div>
+</div>
+<div>
+  <div class="grid-3 center">
+    <div class="card"><img src="./assets/icons/table.png" alt="Table" style="height:72px"><div class="small">Table</div></div>
+    <div class="card"><img src="./assets/icons/arrow.png" alt="->" style="height:42px;opacity:.7"></div>
+    <div class="card"><img src="./assets/icons/phoneqr.png" alt="Phone" style="height:72px"><div class="small">Phone / QR</div></div>
+    <div class="card"><img src="./assets/icons/arrow.png" alt="->" style="height:42px;opacity:.7"></div>
+    <div class="card"><img src="./assets/icons/receipt.png" alt="Receipt" style="height:72px"><div class="small">Receipt</div></div>
+  </div>
+</div>
+</section>
+<section class="center" style="margin:40px 0"><div class="grid-3">
+  <a class="btn" href="/faq.html">FAQ</a><a class="btn" href="/terms.html">Terms</a><a class="btn" href="/pricing.html">Pricing</a>
+</div></section>
+</main>
+<footer class="footer">© <span id="y"></span> QuickPlate</footer><script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body></html>
